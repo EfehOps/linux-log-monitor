@@ -1,6 +1,6 @@
 # Linux Log Monitor
 
-A Bash toolkit that inspects a Linux application log, counts INFI, WARNING and ERRORS entries, extracts error details, and saves a report.
+A Bash toolkit that inspects a Linux application log, counts INFO, WARNING and ERRORS entries, extracts error details, and saves a report.
 
 ## Project Structure
 -logs/application.log - sample application log
