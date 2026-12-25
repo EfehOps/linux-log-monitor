@@ -1,0 +1,21 @@
+APPLICATION LOG ANALYSIS
+generated: Fri Dec 25 08:58:00 WAT 2026
+
+Total log entries: 13
+INFO entries: 6
+WARNING entries: 2
+ERROR entries: 5
+
+ERROR DETAILS
+2026-12-20T08:03:05|ERROR|database|Database connection failed
+2026-12-20T08:03:22|ERROR|database|Database connection failed
+2026-12-20T08:05:45|ERROR|auth|Invalid usercredentials
+2026-12-20T08:08:40|ERROR|web|HTTP 500 internal server error
+2026-12-20T08:10:03|ERROR|database|Database connection failed
+
+REPEATED ERROR LINES
+      1 2026-12-20T08:03:05|ERROR|database|Database connection failed
+      1 2026-12-20T08:03:22|ERROR|database|Database connection failed
+      1 2026-12-20T08:05:45|ERROR|auth|Invalid usercredentials
+      1 2026-12-20T08:08:40|ERROR|web|HTTP 500 internal server error
+      1 2026-12-20T08:10:03|ERROR|database|Database connection failed
